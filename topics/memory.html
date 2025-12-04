@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory - Computer Architecture</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Memory in Computer Architecture</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="cpu.html">CPU</a>
+            <a href="logic-gates.html">Logic Gates</a>
+            <a href="alu.html">ALU</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Overview</h2>
+            <p>
+                Memory is a crucial component of computer architecture. It stores data, instructions, and intermediate
+                results
+                needed by the CPU for processing. Memory can be categorized as primary, secondary, or cache memory.
+            </p>
+            <img src="../images/memory.png" alt="Memory Illustration">
+        </section>
+
+        <section>
+            <h2>Types of Memory</h2>
+            <ul>
+                <li><strong>RAM (Random Access Memory):</strong> Volatile memory used to store temporary data while
+                    programs run.</li>
+                <li><strong>ROM (Read-Only Memory):</strong> Non-volatile memory that stores permanent instructions for
+                    the computer.</li>
+                <li><strong>Cache Memory:</strong> Small, high-speed memory located close to the CPU for frequently used
+                    data.</li>
+                <li><strong>Registers:</strong> Ultra-fast memory within the CPU for immediate data manipulation.</li>
+                <li><strong>Secondary Storage:</strong> Hard drives, SSDs, and other long-term storage devices.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Memory Hierarchy</h2>
+            <p>The memory hierarchy is designed to balance speed and cost:</p>
+            <table>
+                <tr>
+                    <th>Level</th>
+                    <th>Type</th>
+                    <th>Speed</th>
+                    <th>Cost per MB</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Registers</td>
+                    <td>Fastest</td>
+                    <td>High</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Cache</td>
+                    <td>Very fast</td>
+                    <td>High</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>RAM</td>
+                    <td>Moderate</td>
+                    <td>Moderate</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Secondary Storage</td>
+                    <td>Slow</td>
+                    <td>Low</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Memory Access</h2>
+            <p>Memory can be accessed in two main ways:</p>
+            <ul>
+                <li><strong>Sequential Access:</strong> Data is accessed in a fixed sequence (e.g., tape drives).</li>
+                <li><strong>Random Access:</strong> Data can be accessed in any order (e.g., RAM, cache).</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Computer Architecture and Design</p>
+    </footer>
+</body>
+
+</html>
